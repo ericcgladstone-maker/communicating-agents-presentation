@@ -49,7 +49,7 @@
     Object.keys(c.links).forEach(function (k) { U.op(c.links[k], 0.8 * ((f[k] ? 1 - p : 0) + (g[k] ? p : 0))); });
   }
   function tally(h) { var n = M.count(h, 'A'); return 'A ' + n + '  ·  B ' + (6 - n); }
-  function halo(svg, U, c, a, r) { var p = c.pos[a]; var e = U.el('circle', { cx: p[0], cy: p[1], r: r, fill: 'none', stroke: '#6FD8BE', 'stroke-width': 3, 'stroke-dasharray': '2 5' }, c.nodes); U.op(e, 0); return e; }
+  function halo(svg, U, c, a, r) { var p = c.pos[a]; var e = U.el('circle', { cx: p[0], cy: p[1], r: r, fill: 'none', stroke: '#4B3BB8', 'stroke-width': 3, 'stroke-dasharray': '2 5' }, c.nodes); U.op(e, 0); return e; }
 
   // ------------------------------------------------------------ 1. chain
   var CH = M.runSix({ topology: 'chain', mode: 'evidence', rounds: 5 });
@@ -159,8 +159,8 @@
       c.rule = U.text(svg, 884, 40, '', 'word--lg', { 'text-anchor': 'middle' });
       c.frameL = U.el('rect', { x: 200, y: 100, width: 540, height: 580, rx: 24, 'class': 'zone' }, svg);
       c.frameR = U.el('rect', { x: 1100, y: 150, width: 480, height: 480, rx: 24, 'class': 'zone' }, svg);
-      c.selL = U.el('circle', { r: 54, fill: 'none', stroke: '#6FD8BE', 'stroke-width': 4 }, svg);
-      c.selR = U.el('circle', { r: 58, fill: 'none', stroke: '#6FD8BE', 'stroke-width': 4 }, svg);
+      c.selL = U.el('circle', { r: 54, fill: 'none', stroke: '#4B3BB8', 'stroke-width': 4 }, svg);
+      c.selR = U.el('circle', { r: 58, fill: 'none', stroke: '#4B3BB8', 'stroke-width': 4 }, svg);
       c.resL = U.text(svg, 470, 790, '', 'big', { 'text-anchor': 'middle' });
       c.resR = U.text(svg, 1340, 790, '', 'big', { 'text-anchor': 'middle' });
       c.labL = U.text(svg, 470, 720, '', 'lab', { 'text-anchor': 'middle' });
@@ -171,7 +171,7 @@
         var net = q[0], g = q[1], h = net === c.L ? BC[3] : CCx[3];
         ['a5', 'a1'].forEach(function (a) {
           var p = net.pos[a], v = M.readout(h, 'node:' + a);
-          U.el('circle', { cx: p[0], cy: p[1], r: net === c.L ? 54 : 52, fill: 'none', stroke: '#6FD8BE', 'stroke-width': 4 }, g);
+          U.el('circle', { cx: p[0], cy: p[1], r: net === c.L ? 54 : 52, fill: 'none', stroke: '#4B3BB8', 'stroke-width': 4 }, g);
           var below = net === c.L && a === 'a5';
           U.text(g, below ? p[0] : p[0] + (net === c.L ? 84 : 76), below ? p[1] + 105 : p[1] + 8, 'reads ' + v, 'lab ' + (v === 'A' ? 'lab--hi' : 'lab--warm'), below ? { 'text-anchor': 'middle' } : undefined);
         });
@@ -397,7 +397,7 @@
       c.tH = trials(420, 10); c.tF = trials(1340, 1);
       c.nH = U.text(g, 420, 570, 'solved 10 of 10 sampled trials', 'cap', { 'text-anchor': 'middle' });
       c.nF = U.text(g, 1340, 570, 'solved 1 of 10', 'cap', { 'text-anchor': 'middle' });
-      c.sel = U.el('circle', { r: 40, fill: 'none', stroke: '#6FD8BE', 'stroke-width': 4 }, g); U.place(c.sel, 1340 + FP[2][0], 215 + FP[2][1]);
+      c.sel = U.el('circle', { r: 40, fill: 'none', stroke: '#4B3BB8', 'stroke-width': 4 }, g); U.place(c.sel, 1340 + FP[2][0], 215 + FP[2][1]);
       c.selLab = U.text(g, 1340, 630, 'answer read from one agent chosen at random', 'lab lab--hi', { 'text-anchor': 'middle' });
       c.syn = U.text(g, 884, 700, 'synthesis tasks: differences among architectures not resolved', 'cap', { 'text-anchor': 'middle' });
       // 3. Li et al.
@@ -436,7 +436,7 @@
       c.msgs = []; for (var r = 0; r < 2; r++) for (var a = 0; a < 3; a++) for (var b = 0; b < 3; b++) if (a !== b) c.msgs.push({ r: r, a: a, b: b, tk: U.token(c.tk, 'both', { r: 13 }) });
       c.calls = U.text(svg, 1470, 230, '', 'big', { 'text-anchor': 'middle' });
       c.callsLab = U.text(svg, 1470, 290, 'debate: model calls', 'lab', { 'text-anchor': 'middle' });
-      c.l3b = U.text(svg, 1470, 568, 'the matched comparison', 'cap', { 'text-anchor': 'middle', style: 'fill:#6FD8BE' });
+      c.l3b = U.text(svg, 1470, 568, 'the matched comparison', 'cap', { 'text-anchor': 'middle', style: 'fill:#4B3BB8' });
       c.flip = U.text(svg, 1470, 650, 'schematic: a correct answer abandoned', 'lab lab--warm', { 'text-anchor': 'middle' });
       c.flip2 = U.text(svg, 1470, 690, 'after reading peers’ reasoning', 'lab lab--warm', { 'text-anchor': 'middle' });
       return c;
@@ -634,7 +634,7 @@
       var c = brief(svg, U);
       c.var = U.text(svg, PX, 130, '', 'word--lg', { 'text-anchor': 'middle' });
       c.row = U.g(svg); c.cl = [];
-      for (var i = 0; i < 9; i++) { var g = U.g(c.row); g._ring = U.token(g, 'evidence', { r: 17 }); g._disc = U.token(g, 'conclusion', { r: 17 }); g._flag = U.el('circle', { r: 25, fill: 'none', stroke: '#E58C7E', 'stroke-width': 3 }, g); U.place(g, PX - 200 + i * 50, 240); c.cl.push(g); }
+      for (var i = 0; i < 9; i++) { var g = U.g(c.row); g._ring = U.token(g, 'evidence', { r: 17 }); g._disc = U.token(g, 'conclusion', { r: 17 }); g._flag = U.el('circle', { r: 25, fill: 'none', stroke: '#B3261E', 'stroke-width': 3 }, g); U.place(g, PX - 200 + i * 50, 240); c.cl.push(g); }
       c.n1 = U.text(svg, PX, 340, '', 'cap', { 'text-anchor': 'middle' });
       c.n2 = U.text(svg, PX, 390, '', 'cap', { 'text-anchor': 'middle' });
       c.n3 = U.text(svg, PX, 450, '', 'lab lab--warm', { 'text-anchor': 'middle' });

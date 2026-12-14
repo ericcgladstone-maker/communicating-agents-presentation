@@ -5,9 +5,9 @@
 @font-face{font-family:"Geist Variable";font-style:italic;font-weight:100 900;font-display:block;src:url(fonts/geist-latin-wght-italic.woff2) format("woff2-variations")}
 @font-face{font-family:"Geist Mono Variable";font-style:normal;font-weight:100 900;font-display:block;src:url(fonts/geist-mono-latin-wght-normal.woff2) format("woff2-variations")}
 :root{
-  --bg:#071A2B; --deep:#051521; --text:#F6FAFD; --t2:#C6D3DE; --muted:#9FB2C1;
-  --mint:#6FD8BE; --node:#D8F2FF; --edge:#6FA79B; --warm:#D9A863; --alert:#E58C7E; --blue:#8FB6EA;
-  --rule:#ffffff24; --rule-2:#ffffff42;
+  --bg:#FFFFFF; --deep:#F8F8FB; --text:#18152D; --t2:#403D55; --muted:#5C5A6C;
+  --mint:#4B3BB8; --node:#2A2740; --edge:#A6A3BA; --warm:#B26A00; --alert:#B3261E; --blue:#0F7A5A;
+  --rule:#18152D24; --rule-2:#18152D42;
   --sans:"Geist Variable",system-ui,-apple-system,sans-serif; --mono:"Geist Mono Variable",ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
@@ -28,10 +28,10 @@ body{font-family:var(--sans);color:var(--text);-webkit-font-smoothing:antialiase
 .ft__note:empty + .ft__src::before{content:none}
 .kind{position:absolute;right:76px;top:52px;margin:0;padding:7px 14px 6px;font-family:var(--mono);font-size:17px;letter-spacing:.16em;text-transform:uppercase;border:1.5px solid var(--rule-2);border-radius:4px;color:var(--t2);transition:color .4s,border-color .4s}
 .kind:empty{display:none}
-.kind--toy,.kind--sim{color:var(--mint);border-color:#6FD8BE80}
-.kind--human{color:var(--blue);border-color:#8FB6EA99}
+.kind--toy,.kind--sim{color:var(--mint);border-color:#4B3BB880}
+.kind--human{color:var(--blue);border-color:#0F7A5A99}
 .kind--measured{color:var(--text);border-color:var(--text)}
-.kind--engineering{color:var(--warm);border-color:#D9A86399}
+.kind--engineering{color:var(--warm);border-color:#B26A0099}
 .kind--hypothesis{color:var(--t2);border-style:dashed}
 .kind--schematic{color:var(--muted);border-color:var(--rule-2)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -72,7 +72,7 @@ text{font-family:var(--sans)}
 .zone{fill:none;stroke:var(--rule-2);stroke-width:1.6;stroke-dasharray:6 8}
 .bar{fill:var(--edge)} .bar--hi{fill:var(--mint)} .bar--warm{fill:var(--warm)} .bar--mu{fill:var(--muted);opacity:.5} .bar--alert{fill:var(--alert)}
 /* message tokens: shape carries the meaning */
-.tk{filter:drop-shadow(0 0 5px rgba(111,216,190,.35))}
+.tk{filter:drop-shadow(0 0 5px rgba(75,59,184,0.35))}
 .tk-ring{fill:var(--bg);stroke:var(--mint);stroke-width:3.6}
 .tk-hedge{stroke-dasharray:5 4}
 .tk-disc{fill:var(--warm)}
@@ -84,7 +84,7 @@ text{font-family:var(--sans)}
 .tk-dia{fill:var(--bg);stroke:var(--alert);stroke-width:3.4}
 .tk-lab{fill:var(--text);font-family:var(--mono);font-size:22px;font-weight:600;text-anchor:middle;dominant-baseline:central}
 .tk-lab--dark{fill:var(--bg);font-weight:600}
-.tk--conclusion{filter:drop-shadow(0 0 5px rgba(217,168,99,.35))}
+.tk--conclusion{filter:drop-shadow(0 0 5px rgba(178,106,0,0.35))}
 [data-em="1"]{opacity:.45!important} [data-em="0"]{opacity:.14!important}
 .tk-ring.clue-A{stroke:var(--mint)} .tk-ring.clue-B{stroke:var(--blue)}
 .tk--alert .tk-ring{stroke:var(--alert)}

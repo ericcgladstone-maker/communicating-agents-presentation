@@ -135,7 +135,7 @@
         var tall = U.say(EVM ? 1 : 2, EVM ? 'Every other agent receives' : 'The other strong agent');
         M.SIX.agents.forEach(function (a) { c.judge(a, (a === focus ? t >= td : t >= tall) ? H[1].judge[a] : H[0].judge[a]); });
         U.op(c.k3, U.ramp(t, tall + 1.5, 0.8));
-        c.ag[focus].shape.style.filter = t >= t0 && t < tall ? 'drop-shadow(0 0 12px rgba(111,216,190,.7))' : '';
+        c.ag[focus].shape.style.filter = t >= t0 && t < tall ? 'drop-shadow(0 0 12px rgba(75,59,184,0.7))' : '';
       } });
   }
   var P = { clear: function (g) { while (g.firstChild) g.removeChild(g.firstChild); } };

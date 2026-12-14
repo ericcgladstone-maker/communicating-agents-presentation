@@ -1098,7 +1098,7 @@
       var tch = U.say(2, 'these channels'), tsh = U.say(2, 'this shared source'), ttl = U.say(2, 'this tool and its permission'), trd = U.say(2, 'this way of reading the answer');
       U.op(c.cond[0], U.ramp(t, tch, 0.5)); U.op(c.cond[1], U.ramp(t, tsh, 0.5)); U.op(c.cond[2], U.ramp(t, ttl, 0.5));
       U.cls(c.zone, 'box--hi', t >= ttl); if (t >= ttl) strokec(c.zone, MINT); else strokec(c.zone, '');
-      c.ag.a5.shape.style.filter = t >= trd && t < trd + 4 ? 'drop-shadow(0 0 12px rgba(111,216,190,.7))' : '';
+      c.ag.a5.shape.style.filter = t >= trd && t < trd + 4 ? 'drop-shadow(0 0 12px rgba(75,59,184,0.7))' : '';
       U.op(c.acted, t >= p2 ? 0.6 : U.ramp(t, tact + 1.4, 0.5));
     } });
 })();
